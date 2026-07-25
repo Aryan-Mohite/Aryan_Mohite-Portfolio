@@ -12,27 +12,36 @@
     />
     <style>
       :root {
-        --bg: #f6f8fb;
-        --sur: rgba(10, 14, 25, 0.04);
-        --b: rgba(10, 14, 25, 0.1);
-        --bh: rgba(10, 14, 25, 0.22);
-        --A: #0ea5e9;
+        --bg: #050505;
+        --sur: rgba(20, 20, 20, 0.7);
+        --b: rgba(220, 38, 38, 0.25);
+        --bh: rgba(220, 38, 38, 0.6);
+        --A: #dc2626; 
         --Ag: color-mix(in srgb, var(--A) 16%, transparent);
         --A2: color-mix(in srgb, var(--A) 7%, transparent);
-        --P: #0369a1;
+        --P: #991b1b; 
         --Pg: color-mix(in srgb, var(--P) 14%, transparent);
-        --G: #0b1220;
+        --G: #ef4444; 
         --Gg: color-mix(in srgb, var(--G) 10%, transparent);
-        --O: #0369a1;
-        --T: #0b1220;
-        --M: rgba(11, 18, 32, 0.62);
-        --D: rgba(11, 18, 32, 0.36);
-        --btnText: #08111c;
-        --loaderBg: #f6f8fb;
+        --O: #f87171;
+        --T: #f8fafc; 
+        --M: rgba(248, 250, 252, 0.65);
+        --D: rgba(248, 250, 252, 0.4);
+        --btnText: #ffffff;
+        --loaderBg: #020202;
         --fd: "Space Grotesk", sans-serif;
         --fb: "Inter", sans-serif;
         --fm: "JetBrains Mono", monospace;
       }
+
+      /* Flatten and sharpen all rounded components */
+      .glass, .btn, .stat-card, .pcard, .ghstat, .cday, 
+      .lb-track, .lb-fill, .exp-card, .cert-card, .ars-card, 
+      .ars-icon, .rmi, .rm-prog, .rm-prog-bar, .rm-prog-fill, 
+      .ct-link, .open-item, .term, .pbadge, .pl {
+        border-radius: 0px !important;
+      }
+
       html {
         transition: background 0.6s ease;
       }
@@ -107,7 +116,6 @@
         width: min(300px, 80vw);
         height: 2px;
         background: rgba(255, 255, 255, 0.07);
-        border-radius: 2px;
         overflow: hidden;
       }
       .ld-bar {
@@ -319,7 +327,6 @@
         width: 22px;
         height: 1.5px;
         background: var(--M);
-        border-radius: 2px;
         transition: 0.3s;
       }
       .mob-nav {
@@ -406,7 +413,6 @@
       .glass {
         background: var(--sur);
         border: 1px solid var(--b);
-        border-radius: 16px;
         backdrop-filter: blur(16px);
         transition:
           border-color 0.3s,
@@ -601,7 +607,6 @@
         align-items: center;
         gap: 0.5rem;
         padding: 0.82rem 1.75rem;
-        border-radius: 10px;
         font-family: var(--fd);
         font-weight: 600;
         font-size: 0.85rem;
@@ -696,7 +701,6 @@
       .stat-card {
         padding: 1.5rem;
         text-align: center;
-        border-radius: 14px;
       }
       .stat-n {
         font-family: var(--fd);
@@ -750,7 +754,6 @@
       }
       .pcard {
         padding: 2rem;
-        border-radius: 16px;
         position: relative;
         overflow: hidden;
         transition:
@@ -783,7 +786,6 @@
         align-items: center;
         gap: 0.4rem;
         padding: 0.26rem 0.75rem;
-        border-radius: 100px;
         font-size: 0.68rem;
         font-family: var(--fm);
         margin-bottom: 0.9rem;
@@ -864,7 +866,6 @@
         align-items: center;
         gap: 0.38rem;
         padding: 0.46rem 0.9rem;
-        border-radius: 8px;
         font-size: 0.76rem;
         font-family: var(--fd);
         font-weight: 600;
@@ -1003,122 +1004,6 @@
         line-height: 1.72;
       }
 
-      /* GITHUB */
-      .gh-stats {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 1.1rem;
-        margin: 1.75rem 0 1.5rem;
-      }
-      .ghstat {
-        padding: 1.2rem;
-        text-align: center;
-        border-radius: 14px;
-      }
-      .ghn {
-        font-family: var(--fd);
-        font-size: 1.75rem;
-        font-weight: 700;
-        line-height: 1;
-        margin-bottom: 0.4rem;
-      }
-      .ghl {
-        font-size: 0.7rem;
-        color: var(--M);
-        font-family: var(--fm);
-        text-transform: uppercase;
-        letter-spacing: 0.09em;
-      }
-      .gh-lower {
-        display: grid;
-        grid-template-columns: 1.9fr 1fr;
-        gap: 1.5rem;
-      }
-      .contrib-hdr {
-        padding: 1rem 1.4rem 0.65rem;
-        font-family: var(--fd);
-        font-weight: 600;
-        font-size: 0.85rem;
-        border-bottom: 1px solid var(--b);
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-      }
-      .contrib-grid {
-        padding: 1rem 1.2rem 1.2rem;
-        display: flex;
-        flex-direction: column;
-        gap: 2.5px;
-      }
-      .crow {
-        display: grid;
-        grid-template-columns: repeat(53, 1fr);
-        gap: 2.5px;
-      }
-      .cday {
-        height: 10px;
-        border-radius: 2px;
-        background: color-mix(in srgb, var(--A) 4%, transparent);
-        transition: 0.2s;
-      }
-      .cday:hover {
-        transform: scale(1.4);
-      }
-      .cday.l1 {
-        background: color-mix(in srgb, var(--A) 13%, transparent);
-      }
-      .cday.l2 {
-        background: color-mix(in srgb, var(--A) 30%, transparent);
-      }
-      .cday.l3 {
-        background: color-mix(in srgb, var(--A) 55%, transparent);
-      }
-      .cday.l4 {
-        background: color-mix(in srgb, var(--A) 85%, transparent);
-      }
-      .langs-wrap {
-        padding: 1.4rem;
-      }
-      .langs-title {
-        font-family: var(--fd);
-        font-weight: 600;
-        margin-bottom: 1.4rem;
-        font-size: 0.85rem;
-      }
-      .lbar {
-        margin-bottom: 1.1rem;
-      }
-      .lb-hd {
-        display: flex;
-        justify-content: space-between;
-        margin-bottom: 0.38rem;
-      }
-      .lb-name {
-        font-family: var(--fm);
-        font-size: 0.76rem;
-        color: var(--M);
-      }
-      .lb-pct {
-        font-size: 0.76rem;
-        color: var(--D);
-      }
-      .lb-track {
-        height: 5px;
-        background: rgba(255, 255, 255, 0.06);
-        border-radius: 3px;
-        overflow: hidden;
-      }
-      .lb-fill {
-        height: 100%;
-        border-radius: 3px;
-        transform: scaleX(0);
-        transform-origin: left;
-        transition: transform 1.1s cubic-bezier(0.4, 0, 0.2, 1);
-      }
-      .lb-fill.vis {
-        transform: scaleX(1);
-      }
-
       /* EXPERIENCE */
       .exp-card {
         padding: 2.1rem 2.4rem;
@@ -1186,7 +1071,6 @@
       .cert-icon {
         width: 46px;
         height: 46px;
-        border-radius: 12px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -1233,7 +1117,6 @@
       .ars-icon {
         width: 38px;
         height: 38px;
-        border-radius: 10px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -1288,7 +1171,6 @@
         align-items: center;
         gap: 0.7rem;
         padding: 0.7rem 0.85rem;
-        border-radius: 8px;
         margin-bottom: 0.5rem;
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid var(--b);
@@ -1321,7 +1203,6 @@
         padding: 0.9rem;
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid var(--b);
-        border-radius: 8px;
       }
       .rm-prog-lbl {
         font-family: var(--fm);
@@ -1334,12 +1215,10 @@
       .rm-prog-bar {
         height: 4px;
         background: rgba(255, 255, 255, 0.07);
-        border-radius: 2px;
         overflow: hidden;
       }
       .rm-prog-fill {
         height: 100%;
-        border-radius: 2px;
         width: 0;
         transition: width 1.3s cubic-bezier(0.4, 0, 0.2, 1);
       }
@@ -1378,7 +1257,6 @@
         align-items: center;
         gap: 0.9rem;
         padding: 0.88rem 1.1rem;
-        border-radius: 10px;
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid var(--b);
         text-decoration: none;
@@ -1425,7 +1303,6 @@
         align-items: center;
         gap: 0.58rem;
         padding: 0.8rem 0.88rem;
-        border-radius: 9px;
         background: rgba(255, 255, 255, 0.03);
         border: 1px solid var(--b);
         font-family: var(--fd);
@@ -1494,7 +1371,6 @@
         width: min(700px, 94vw);
         background: #0c1117;
         border: 1px solid color-mix(in srgb, var(--A) 22%, transparent);
-        border-radius: 14px;
         overflow: hidden;
         font-family: var(--fm);
         box-shadow:
@@ -1830,7 +1706,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#journey">Journey</a></li>
-        <li><a href="#github">GitHub</a></li>
+        <li><a href="#lab-projects">Mini-Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -1843,7 +1719,7 @@
       <a href="#skills" onclick="closeMob()">Skills</a>
       <a href="#projects" onclick="closeMob()">Projects</a>
       <a href="#journey" onclick="closeMob()">Journey</a>
-      <a href="#github" onclick="closeMob()">GitHub</a>
+      <a href="#lab-projects" onclick="closeMob()">Mini-Projects</a>
       <a href="#experience" onclick="closeMob()">Experience</a>
       <a href="#contact" onclick="closeMob()">Contact</a>
     </div>
@@ -1970,23 +1846,23 @@
       </div>
       <div class="g-legend">
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: #0ea5e9"></div>
+          <div class="g-leg-dot" style="background: var(--A)"></div>
           Frontend
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: #0b1220"></div>
+          <div class="g-leg-dot" style="background: var(--bg)"></div>
           Backend
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: #0369a1"></div>
+          <div class="g-leg-dot" style="background: var(--O)"></div>
           Database
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: #b45309"></div>
+          <div class="g-leg-dot" style="background: var(--P)"></div>
           AI / ML
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: #dc2626"></div>
+          <div class="g-leg-dot" style="background: var(--G)"></div>
           Tools
         </div>
       </div>
@@ -2124,7 +2000,6 @@
               padding: 0.7rem 1rem;
               background: color-mix(in srgb, var(--P) 7%, transparent);
               border: 1px solid color-mix(in srgb, var(--P) 22%, transparent);
-              border-radius: 8px;
               font-size: 0.76rem;
               color: var(--P);
               font-family: var(--fm);
@@ -2247,104 +2122,42 @@
 
     <div class="divider"></div>
 
-    <!-- GITHUB -->
-    <section class="sec" id="github">
-      <div class="slabel">GitHub Analytics</div>
+    <!-- LAB & MINI-PROJECTS -->
+    <section class="sec" id="lab-projects">
+      <div class="slabel">Lab & Coursework</div>
       <h2 class="stitle fu" data-fu="blur">
-        Code <span class="gt">Footprint</span>
+        Recent <span class="gt">Mini-Projects</span>
       </h2>
-      <div class="gh-stats">
-        <div class="glass ghstat fu">
-          <div class="ghn gt" data-count="500" data-sfx="+">0</div>
-          <div class="ghl">Commits</div>
-        </div>
-        <div class="glass ghstat fu" style="transition-delay: 0.1s">
-          <div class="ghn" style="color: var(--P)" data-count="30" data-sfx="+">
-            0
-          </div>
-          <div class="ghl">Repos</div>
-        </div>
-        <div class="glass ghstat fu" style="transition-delay: 0.2s">
-          <div class="ghn" style="color: var(--G)" data-count="12">0</div>
-          <div class="ghl">Stars</div>
-        </div>
-        <div class="glass ghstat fu" style="transition-delay: 0.3s">
-          <div class="ghn" style="color: var(--O)" data-count="8">0</div>
-          <div class="ghl">Followers</div>
-        </div>
-      </div>
-      <div class="gh-lower">
-        <div class="glass fu">
-          <div class="contrib-hdr">
-            <span>Contribution Activity — 2025</span
-            ><span
-              style="font-family: var(--fm); font-size: 0.7rem; color: var(--M)"
-              >500+ contributions</span
-            >
-          </div>
-          <div class="contrib-grid" id="cgraph"></div>
-        </div>
-        <div class="glass langs-wrap fu" style="transition-delay: 0.15s">
-          <div class="langs-title">Top Languages</div>
-          <div class="lbar">
-            <div class="lb-hd">
-              <span class="lb-name">Python</span><span class="lb-pct">42%</span>
-            </div>
-            <div class="lb-track">
-              <div
-                class="lb-fill"
-                style="
-                  background: linear-gradient(90deg, var(--A), #009fc0);
-                  width: 42%;
-                "
-              ></div>
-            </div>
-          </div>
-          <div class="lbar">
-            <div class="lb-hd">
-              <span class="lb-name">JavaScript</span
-              ><span class="lb-pct">28%</span>
-            </div>
-            <div class="lb-track">
-              <div
-                class="lb-fill"
-                style="
-                  background: linear-gradient(90deg, var(--P), #9b7fff);
-                  width: 28%;
-                "
-              ></div>
-            </div>
-          </div>
-          <div class="lbar">
-            <div class="lb-hd">
-              <span class="lb-name">HTML / CSS</span
-              ><span class="lb-pct">18%</span>
-            </div>
-            <div class="lb-track">
-              <div
-                class="lb-fill"
-                style="
-                  background: linear-gradient(90deg, var(--G), #00cc6a);
-                  width: 18%;
-                "
-              ></div>
-            </div>
-          </div>
-          <div class="lbar">
-            <div class="lb-hd">
-              <span class="lb-name">SQL</span><span class="lb-pct">12%</span>
-            </div>
-            <div class="lb-track">
-              <div
-                class="lb-fill"
-                style="
-                  background: linear-gradient(90deg, var(--O), #e6a000);
-                  width: 12%;
-                "
-              ></div>
-            </div>
+      <div class="proj-grid">
+        
+        <div class="glass pcard fu" data-fu="scale">
+          <div class="pbadge b-f"><span class="bd"></span>Backend Focus</div>
+          <h3 class="ptitle">Library Management REST API</h3>
+          <p class="pdesc">
+            A robust backend service engineered for managing library inventory, user interactions, and book tracking. Built with complete RESTful principles, handling complex database relationships and optimized server initialization.
+          </p>
+          <div class="stack">
+            <span class="si">Node.js</span>
+            <span class="si">Express.js</span>
+            <span class="si">MySQL</span>
+            <span class="si">REST Architecture</span>
           </div>
         </div>
+
+        <div class="glass pcard fu" data-fu="scale" style="transition-delay: 0.1s">
+          <div class="pbadge b-a"><span class="bd"></span>Frontend Focus</div>
+          <h3 class="ptitle">React Task Ecosystem</h3>
+          <p class="pdesc">
+            A comprehensive productivity application featuring task deadlines, customizable reminders, and intuitive drag-and-drop sorting capabilities. Includes a fully integrated dark mode toggle for enhanced accessibility.
+          </p>
+          <div class="stack">
+            <span class="si">ReactJS</span>
+            <span class="si">State Management</span>
+            <span class="si">Drag & Drop UI</span>
+            <span class="si">JavaScript</span>
+          </div>
+        </div>
+        
       </div>
     </section>
 
@@ -2892,7 +2705,7 @@
           this.vx = (Math.random() - 0.5) * 0.15;
           this.vy = -(Math.random() * 0.25 + 0.05);
           this.a = Math.random() * 0.38 + 0.07;
-          this.c = Math.random() > 0.5 ? "0,229,255" : "123,97,255";
+          this.c = Math.random() > 0.5 ? "220,38,38" : "153,27,27"; // Red shades for particles
           return this;
         },
         tick() {
@@ -2940,9 +2753,9 @@
               const a = w * 0.06;
               ctx.beginPath();
               ctx.arc(x, y, 1.1, 0, Math.PI * 2);
-              ctx.fillStyle = `rgba(0,229,255,${a * 1.6})`;
+              ctx.fillStyle = `rgba(220,38,38,${a * 1.6})`;
               ctx.fill();
-              ctx.strokeStyle = `rgba(0,229,255,${a * 0.5})`;
+              ctx.strokeStyle = `rgba(220,38,38,${a * 0.5})`;
               ctx.lineWidth = 0.3;
               if (x + step < W + step) {
                 ctx.beginPath();
@@ -3061,24 +2874,28 @@
           { n: "REST API", cat: "be", orb: 4, base: Math.PI * 1.45 },
           { n: "Figma", cat: "tl", orb: 4, base: Math.PI * 1.78 },
         ];
+        
+        // Colors corresponding to CSS variables updated to match the red theme
         const colors = {
-          fe: "#0EA5E9",
-          be: "#0B1220",
-          db: "#0369A1",
-          ai: "#B45309",
-          tl: "#DC2626",
+          fe: "#dc2626", // --A
+          be: "#050505", // --bg
+          db: "#f87171", // --O
+          ai: "#991b1b", // --P
+          tl: "#ef4444", // --G
         };
+        
         const spds = [0, 0.32, 0.2, 0.13, 0.09];
         const rads = [0, 72, 120, 174, 228];
         let hov = -1,
           t = 0;
         const rootStyle = getComputedStyle(document.documentElement);
-        const accentHex = rootStyle.getPropertyValue("--A").trim() || "#0EA5E9";
-        const secHex = rootStyle.getPropertyValue("--P").trim() || "#0369A1";
-        const textHex = rootStyle.getPropertyValue("--T").trim() || "#0B1220";
+        const accentHex = rootStyle.getPropertyValue("--A").trim() || "#dc2626";
+        const secHex = rootStyle.getPropertyValue("--P").trim() || "#991b1b";
+        const textHex = rootStyle.getPropertyValue("--T").trim() || "#f8fafc";
         const ringRgb = hexRgb2(textHex);
         const accentRgb = hexRgb2(accentHex);
         const secRgb = hexRgb2(secHex);
+        
         function hexRgb2(h) {
           h = h.replace("#", "");
           if (h.length === 3)
@@ -3178,9 +2995,8 @@
               ph2 = 10;
             if (canvas.getContext) {
               ctx.beginPath();
-              if (ctx.roundRect)
-                ctx.roundRect(p.x - pw2, p.y - ph2, pw2 * 2, ph2 * 2, 5);
-              else ctx.rect(p.x - pw2, p.y - ph2, pw2 * 2, ph2 * 2);
+              // Changed roundRect to rect since we are using sharp theme
+              ctx.rect(p.x - pw2, p.y - ph2, pw2 * 2, ph2 * 2);
               ctx.fillStyle = `rgba(${rgb},${isH ? 0.12 : 0.07})`;
               ctx.fill();
               ctx.strokeStyle = `rgba(${rgb},${isH ? 0.65 : 0.28})`;
@@ -3197,25 +3013,6 @@
         }
         draw();
       })();
-
-      /* ── CONTRIBUTION GRAPH ── */
-      const cg = document.getElementById("cgraph");
-      if (cg) {
-        for (let d = 0; d < 7; d++) {
-          const row = document.createElement("div");
-          row.className = "crow";
-          for (let w = 0; w < 53; w++) {
-            const cell = document.createElement("div");
-            const l =
-              Math.random() > 0.4
-                ? Math.min(Math.floor(Math.random() * 4 + 1), 4)
-                : 0;
-            cell.className = "cday" + (l ? " l" + l : "");
-            row.appendChild(cell);
-          }
-          cg.appendChild(row);
-        }
-      }
 
       /* ── NAV ── */
       window.addEventListener("scroll", () =>
@@ -3341,7 +3138,7 @@
         const accent =
           getComputedStyle(document.documentElement)
             .getPropertyValue("--A")
-            .trim() || "#E11D3C";
+            .trim() || "#dc2626";
         function frame() {
           ctx.fillStyle = "rgba(0,0,0,.08)";
           ctx.fillRect(0, 0, innerWidth, innerHeight);
