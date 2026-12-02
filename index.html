@@ -12,51 +12,53 @@
     />
     <style>
       :root {
-        --bg: #050505;
-        --sur: rgba(20, 20, 20, 0.7);
-        --b: rgba(220, 38, 38, 0.25);
-        --bh: rgba(220, 38, 38, 0.6);
-        --A: #dc2626;
-        --Ag: color-mix(in srgb, var(--A) 16%, transparent);
-        --A2: color-mix(in srgb, var(--A) 7%, transparent);
-        --P: #991b1b;
+        --bg: #0b0f17;
+        --sur: rgba(17, 24, 39, 0.68);
+        --b: rgba(148, 163, 184, 0.14);
+        --bh: rgba(56, 189, 248, 0.4);
+        --A: #38bdf8;
+        --Ag: color-mix(in srgb, var(--A) 14%, transparent);
+        --A2: color-mix(in srgb, var(--A) 6%, transparent);
+        --P: #818cf8;
         --Pg: color-mix(in srgb, var(--P) 14%, transparent);
-        --G: #ef4444;
-        --Gg: color-mix(in srgb, var(--G) 10%, transparent);
-        --O: #f87171;
-        --T: #f8fafc;
-        --M: rgba(248, 250, 252, 0.65);
-        --D: rgba(248, 250, 252, 0.4);
-        --btnText: #ffffff;
-        --loaderBg: #020202;
+        --G: #34d399;
+        --Gg: color-mix(in srgb, var(--G) 12%, transparent);
+        --O: #2dd4bf;
+        --T: #e2e8f0;
+        --M: rgba(203, 213, 225, 0.72);
+        --D: rgba(148, 163, 184, 0.55);
+        --btnText: #0b0f17;
+        --loaderBg: #070a10;
         --fd: "Space Grotesk", sans-serif;
         --fb: "Inter", sans-serif;
         --fm: "JetBrains Mono", monospace;
       }
 
-      /* Flatten and sharpen all rounded components */
+      /* Subtle architectural radius */
       .glass,
-      .btn,
       .stat-card,
       .pcard,
+      .exp-card,
+      .cert-card,
+      .ars-card,
+      .ct-link,
+      .open-item,
+      .term {
+        border-radius: 10px;
+      }
+      .btn,
       .ghstat,
       .cday,
       .lb-track,
       .lb-fill,
-      .exp-card,
-      .cert-card,
-      .ars-card,
       .ars-icon,
       .rmi,
       .rm-prog,
       .rm-prog-bar,
       .rm-prog-fill,
-      .ct-link,
-      .open-item,
-      .term,
       .pbadge,
       .pl {
-        border-radius: 0px !important;
+        border-radius: 6px;
       }
 
       html {
@@ -1722,9 +1724,9 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#lab-projects">Mini-Projects</a></li>
+        <li><a href="#lab-projects">Coursework</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#journey">Journey</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <button class="nav-ham" onclick="toggleMob()" aria-label="Menu">
@@ -1735,9 +1737,9 @@
       <a href="#about" onclick="closeMob()">About</a>
       <a href="#skills" onclick="closeMob()">Skills</a>
       <a href="#projects" onclick="closeMob()">Projects</a>
-      <a href="#journey" onclick="closeMob()">Journey</a>
-      <a href="#lab-projects" onclick="closeMob()">Mini-Projects</a>
+      <a href="#lab-projects" onclick="closeMob()">Coursework</a>
       <a href="#experience" onclick="closeMob()">Experience</a>
+      <a href="#journey" onclick="closeMob()">Journey</a>
       <a href="#contact" onclick="closeMob()">Contact</a>
     </div>
 
@@ -1745,20 +1747,20 @@
     <section class="sec sec-full" id="hero">
       <div id="hero-grid"></div>
       <div class="h-eye">Engineering Ideas Into Reality</div>
-      <h1 class="h-name">Aryan Sandip Mohite</h1>
+      <h1 class="h-name">Aryan Mohite</h1>
       <div class="h-sub">
-        <span class="h-role a">Engineer</span><span class="h-div"> · </span>
-        <span class="h-role p">Developer</span><span class="h-div"> · </span>
-        <span class="h-role g">Builder</span>
+        <span class="h-role a">Full-Stack</span><span class="h-div"> · </span>
+        <span class="h-role p">Applied AI</span><span class="h-div"> · </span>
+        <span class="h-role g">Systems</span>
       </div>
       <div class="h-typing">
         <span id="typ-txt"></span><span class="h-cur"></span>
       </div>
       <div class="h-ctas">
         <a href="#projects" class="btn btn-p">View Projects ↓</a>
-        <a href="#" class="btn btn-s">Resume ↗</a>
+        <a href="Aryan_Mohite_Updated_Resume_2026.docx" download class="btn btn-s">Resume ↗</a>
         <a
-          href="https://github.com/Aryan-Mohite/" 
+          href="https://github.com/Aryan-Mohite" 
           target="_blank" 
           class="btn btn-s"
           >GitHub</a
@@ -1788,35 +1790,33 @@
           </h2>
           <div class="glass about-card fu glow-a" data-fu="left">
             <p class="ap">
-              I'm a Third Year CSE student with a deep passion for building
-              things that solve real problems. Whether it's a full-stack web
-              app, an AI-powered tool, or a complex database system — I learn by
-              shipping.
+              I'm a third-year Computer Science &amp; Engineering student at
+              <strong>Walchand College of Engineering, Sangli</strong>, focused on
+              building practical software products and applied AI systems.
             </p>
             <p class="ap">
-              Currently exploring the intersection of
-              <span style="color: var(--A)">Web Development</span>,
-              <span style="color: var(--P)">AI / ML</span>, and
-              <span style="color: var(--G)">Systems Design</span>. I believe the
-              best way to understand technology is to build with it.
+              I have hands-on experience developing and deploying
+              <span style="color: var(--A)">full-stack applications</span>,
+              <span style="color: var(--P)">LLM &amp; RAG workflows</span>, and
+              <span style="color: var(--G)">backend &amp; compiler systems</span>
+              — from syllabus-driven AI platforms to live multiplayer esports hubs.
             </p>
             <div class="tags">
-              <span class="tag">TY CSE Student</span
-              ><span class="tag">Web Dev Intern</span>
-              <span class="tag">Project-Based Learner</span
-              ><span class="tag">AI / ML Enthusiast</span>
-              <span class="tag">Product Builder</span
-              ><span class="tag">Open Source</span>
+              <span class="tag">TY CSE · WCE Sangli</span>
+              <span class="tag">Co-Founder @ ArenaX</span>
+              <span class="tag">Full-Stack Dev</span>
+              <span class="tag">LangGraph &amp; RAG</span>
+              <span class="tag">Compilers &amp; C++</span>
             </div>
           </div>
         </div>
         <div class="stats-grid">
           <div class="glass stat-card fu glow-a">
-            <div class="stat-n gt" data-count="8" data-sfx="+">0</div>
-            <div class="stat-l">Projects Built</div>
+            <div class="stat-n gt" data-count="2">0</div>
+            <div class="stat-l">Live Platforms</div>
           </div>
           <div class="glass stat-card fu glow-p" style="transition-delay: 0.1s">
-            <div class="stat-n" style="color: var(--P)" data-count="3">0</div>
+            <div class="stat-n" style="color: var(--P)" data-count="2">0</div>
             <div class="stat-l">Internships</div>
           </div>
           <div class="glass stat-card fu" style="transition-delay: 0.2s">
@@ -1828,18 +1828,17 @@
             >
               0
             </div>
-            <div class="stat-l">Technologies</div>
+            <div class="stat-l">Core Technologies</div>
           </div>
           <div class="glass stat-card fu" style="transition-delay: 0.3s">
             <div
               class="stat-n"
               style="color: var(--O)"
-              data-count="30"
-              data-sfx="+"
+              data-count="6"
             >
               0
             </div>
-            <div class="stat-l">GitHub Repos</div>
+            <div class="stat-l">Public GitHub Repos</div>
           </div>
         </div>
       </div>
@@ -1873,20 +1872,20 @@
           Frontend
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: var(--bg)"></div>
+          <div class="g-leg-dot" style="background: var(--P)"></div>
           Backend
         </div>
         <div class="g-leg">
           <div class="g-leg-dot" style="background: var(--O)"></div>
-          Database
+          Database &amp; Vector
         </div>
         <div class="g-leg">
-          <div class="g-leg-dot" style="background: var(--P)"></div>
-          AI / ML
+          <div class="g-leg-dot" style="background: #a78bfa"></div>
+          AI / RAG
         </div>
         <div class="g-leg">
           <div class="g-leg-dot" style="background: var(--G)"></div>
-          Tools
+          Systems &amp; Tools
         </div>
       </div>
     </section>
@@ -1913,21 +1912,23 @@
       </p>
       <div class="proj-grid">
         <div class="glass pcard pfeat fu" data-fu="scale">
-          <div class="pbadge b-f"><span class="bd"></span>Featured Project</div>
-          <h3 class="ptitle">ArenaX - The Ultimate eSports Hub</h3>
+          <div class="pbadge b-f"><span class="bd"></span>Featured · Live</div>
+          <h3 class="ptitle">StudyOS — AI-Powered Study Platform</h3>
           <p class="pdesc">
-            A comprehensive eSports platform with full Tournament management,
-            Team organization, Live Streams, Game Quizes, and a community layer
-            — Designed and shipped [ architecture to deployment. ]
+            A syllabus-driven study platform for engineering students that
+            parses syllabus PDFs into structured topic trees, generates grounded
+            notes and difficulty-tiered MCQs via RAG over uploaded reference
+            material, and builds day-by-day exam study plans with per-topic
+            mastery tracking.
           </p>
           <div class="arch-row">
             <div>
               <div class="ac-lbl">Architecture</div>
-              <div class="ac-val">MVC Pattern</div>
+              <div class="ac-val">Next.js + FastAPI</div>
             </div>
             <div>
-              <div class="ac-lbl">Database</div>
-              <div class="ac-val">MySQL · 30+ tables</div>
+              <div class="ac-lbl">Data &amp; RAG</div>
+              <div class="ac-val">MySQL · Qdrant</div>
             </div>
             <div>
               <div class="ac-lbl">Status</div>
@@ -1935,26 +1936,31 @@
             </div>
           </div>
           <div class="feat-feats">
-            <div class="feat-item">Tournament bracket system</div>
-            <div class="feat-item">Team &amp; player management</div>
-            <div class="feat-item">Live match tracking</div>
-            <div class="feat-item">Quiz and LeaderBoards</div>
-            <div class="feat-item">JWT authentication</div>
-            <div class="feat-item">REST API — 30+ endpoints</div>
+            <div class="feat-item">Syllabus PDF topic-tree parsing</div>
+            <div class="feat-item">RAG-grounded notes &amp; MCQs</div>
+            <div class="feat-item">LangGraph validate-repair flows</div>
+            <div class="feat-item">Day-by-day exam study plans</div>
+            <div class="feat-item">Clerk auth &amp; MySQL caching</div>
+            <div class="feat-item">Per-topic mastery &amp; streaks</div>
           </div>
           <div class="stack">
-            <span class="si">React</span><span class="si">JavaScript</span
-            ><span class="si">NodeJS</span><span class="si">MySQL</span
-            ><span class="si">REST API</span><span class="si">TailwindCSS</span
-            ><span class="si">JWT</span>
+            <span class="si">Next.js</span><span class="si">TypeScript</span
+            ><span class="si">Python</span><span class="si">FastAPI</span
+            ><span class="si">LangChain</span><span class="si">LangGraph</span
+            ><span class="si">MySQL</span><span class="si">Qdrant</span>
           </div>
           <div class="plinks">
             <a
-              href="https://github.com/Aryan-Mohite/ArenaX_Hostinger"
+              href="https://github.com/Aryan-Mohite/StudyOS"
               target="_blank"
               class="pl pl-g"
               >⬡ GitHub</a
-            ><a href="https://arenax.io/" class="pl pl-d">↗ Live </a>
+            ><a
+              href="https://study-os-liart-six.vercel.app/"
+              target="_blank"
+              class="pl pl-d"
+              >↗ Live App</a
+            >
           </div>
         </div>
 
@@ -1963,85 +1969,68 @@
           data-fu="left"
           style="transition-delay: 0.1s"
         >
-          <div class="pbadge b-a"><span class="bd"></span>Active</div>
-          <h3 class="ptitle">EV Battery Swapping Technology WebPage</h3>
+          <div class="pbadge b-a"><span class="bd"></span>Co-Founded · Live</div>
+          <h3 class="ptitle">ArenaX — Esports Platform</h3>
           <p class="pdesc">
-            An interactive educational website that explains the concept of
-            Electric Vehicle (EV) Battery Swapping Technology. The website
-            provides information on how battery swapping works, compares it with
-            conventional EV charging, includes an educational video, animations,
-            an interactive quiz, and supports light/dark mode to enhance the
-            user experience.
+            A live esports platform bringing tournament discovery, teammate
+            finding, player profiles, gaming communities, and streaming together.
+            Co-founded and built collaboratively with Aditya Suryawanshi,
+            spanning frontend, backend APIs, auth, and deployment.
           </p>
           <div class="arch-row" style="grid-template-columns: 1fr 1fr">
             <div>
-              <div class="ac-lbl">Static Webpage</div>
-              <div class="ac-val">Client-Side Web Architecture</div>
+              <div class="ac-lbl">Stack</div>
+              <div class="ac-val">React · Node · MySQL</div>
             </div>
             <div>
               <div class="ac-lbl">Status</div>
-              <div class="ac-val" style="color: var(--G)">Shipped ✓</div>
+              <div class="ac-val" style="color: var(--G)">Live ✓</div>
             </div>
           </div>
           <div class="stack">
-            <span class="si">HTML</span><span class="si">CSS3</span
-            ><span class="si">JavaScript (Vanilla JS)</span
-            ><span class="si">Google Fonts (Poppins)</span
-            ><span class="si"
-              >Browser Local Storage (for theme persistence)</span
-            >
-          </div>
-          <div class="plinks">
-            <a
-              href="https://github.com/Aryan-Mohite/Internship-Final-Project"
-              target="_blank"
-              class="pl pl-g"
-              >⬡ GitHub</a
-            >
+            <span class="si">React</span><span class="si">Vite</span
+            ><span class="si">Node.js</span><span class="si">Express.js</span
+            ><span class="si">MySQL</span><span class="si">Socket.IO</span
+            ><span class="si">JWT</span>
           </div>
         </div>
 
         <div
           class="glass pcard fu"
           data-fu="right"
-          style="
-            border-color: color-mix(in srgb, var(--P) 28%, transparent);
-            transition-delay: 0.2s;
-          "
+          style="transition-delay: 0.2s"
         >
-          <div class="pbadge b-u">
-            <span class="bd"></span>Currently Designing
-          </div>
-          <h3 class="ptitle">
-            AI StudyOS
-            <span style="color: var(--D); font-size: 0.82rem; font-weight: 400"
-              >— Upcoming</span
-            >
-          </h3>
+          <div class="pbadge b-a"><span class="bd"></span>Compiler Design</div>
+          <h3 class="ptitle">OptiScript — ML-Assisted API Compiler</h3>
           <p class="pdesc">
-            An AI-powered web application that enables students to upload
-            syllabus PDFs and automatically generate well-structured study notes
-            using Large Language Models. The platform includes secure
-            authentication, a personalized dashboard, PDF text extraction, and
-            AI-assisted note generation to make exam preparation more efficient.
+            A compiler that transforms a one-line-per-route DSL into Express.js
+            endpoints and parameterized MySQL queries. Features a hand-written
+            lexer, LL(1) recursive-descent parser with Gemini/Claude/Levenshtein
+            error recovery, symbol table, quadruples ICG, dead-code optimizer,
+            and a React + Vite playground.
           </p>
-          <div class="stack">
-            <span class="si">React</span><span class="si">Python</span
-            ><span class="si">LLM APIs</span><span class="si">Vector DB</span
-            ><span class="si">AI Agents</span>
+          <div class="arch-row" style="grid-template-columns: 1fr 1fr">
+            <div>
+              <div class="ac-lbl">Pipeline</div>
+              <div class="ac-val">6-Phase Compiler</div>
+            </div>
+            <div>
+              <div class="ac-lbl">Tests</div>
+              <div class="ac-val" style="color: var(--G)">8 Suites + DB</div>
+            </div>
           </div>
-          <div
-            style="
-              margin-top: 0.9rem;
-              padding: 0.7rem 1rem;
-              background: color-mix(in srgb, var(--P) 7%, transparent);
-              border: 1px solid color-mix(in srgb, var(--P) 22%, transparent);
-              font-size: 0.76rem;
-              color: var(--P);
-              font-family: var(--fm);
-            "
-          >
-            // System design in progress — ETA Aug-2026
+          <div class="stack">
+            <span class="si">Node.js</span><span class="si">React</span
+            ><span class="si">Vite</span><span class="si">MySQL</span
+            ><span class="si">LL(1) Parser</span><span class="si">Gemini / Claude API</span>
+          </div>
+          <div class="plinks">
+            <a
+              href="https://github.com/Aryan-Mohite/OptiScript-ML-Assisted-API-Compiler"
+              target="_blank"
+              class="pl pl-g"
+              >⬡ GitHub</a
+            >
           </div>
         </div>
       </div>
@@ -2061,13 +2050,13 @@
             class="tl-dot"
             style="background: var(--A); box-shadow: 0 0 10px var(--Ag)"
           ></div>
-          <div class="tl-yr">2022</div>
+          <div class="tl-yr">2024</div>
           <div>
-            <div class="tl-t">Started Coding</div>
+            <div class="tl-t">B.Tech CSE · Walchand College of Engineering, Sangli</div>
             <div class="tl-d">
-              First steps into programming. Wrote my first Hello World and got
-              hooked. Discovering that logic could create things from nothing
-              felt like a superpower.
+              Started Computer Science &amp; Engineering (2024–2028). Built a
+              foundation in C++, data structures, web fundamentals, and
+              problem-solving.
             </div>
           </div>
         </div>
@@ -2076,13 +2065,12 @@
             class="tl-dot"
             style="background: var(--P); box-shadow: 0 0 10px var(--Pg)"
           ></div>
-          <div class="tl-yr">2023</div>
+          <div class="tl-yr">Jun – Jul 2025</div>
           <div>
-            <div class="tl-t">First HTML Project</div>
+            <div class="tl-t">Web Development Internship · IINNFOKIDAA Solutions</div>
             <div class="tl-d">
-              Built my first web page from scratch. Discovered that code could
-              produce things other people could actually see and use —
-              immediately wanted to build more.
+              First industry internship — designed and built a responsive
+              informational website on EV battery-swapping technology.
             </div>
           </div>
         </div>
@@ -2091,13 +2079,27 @@
             class="tl-dot"
             style="background: var(--G); box-shadow: 0 0 10px var(--Gg)"
           ></div>
-          <div class="tl-yr">2024</div>
+          <div class="tl-yr">2026</div>
           <div>
-            <div class="tl-t">Web Development Internship</div>
+            <div class="tl-t">Agentic AI Internship &amp; StudyOS</div>
             <div class="tl-d">
-              First professional experience — shipping code for real users,
-              learning team workflows, code reviews, and what production-ready
-              actually means.
+              Completed the Agentic AI internship at Capabl India and shipped
+              StudyOS — a full-stack Next.js + FastAPI + LangGraph + Qdrant RAG
+              study platform.
+            </div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div
+            class="tl-dot"
+            style="background: var(--O); box-shadow: 0 0 10px rgba(45, 212, 191, 0.25)"
+          ></div>
+          <div class="tl-yr">2026 – Present</div>
+          <div>
+            <div class="tl-t">Co-Founder &amp; Lead Engineer · ArenaX</div>
+            <div class="tl-d">
+              Co-building and launching a live esports platform with React,
+              Node.js, Express, MySQL, Socket.IO, and JWT authentication.
             </div>
           </div>
         </div>
@@ -2105,51 +2107,18 @@
           <div
             class="tl-dot"
             style="
-              background: var(--O);
-              box-shadow: 0 0 10px rgba(255, 184, 0, 0.28);
-            "
-          ></div>
-          <div class="tl-yr">2024</div>
-          <div>
-            <div class="tl-t">EV Battery Swapping Technology Website</div>
-            <div class="tl-d">
-              Designed An interactive educational website that explains the
-              concept of Electric Vehicle (EV) Battery Swapping Technology.
-            </div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div
-            class="tl-dot"
-            style="background: var(--A); box-shadow: 0 0 12px var(--Ag)"
-          ></div>
-          <div class="tl-yr">2025-2026</div>
-          <div>
-            <div class="tl-t">ArenaX -The Ultimate eSports Hub</div>
-            <div class="tl-d">
-              Most ambitious project yet. Designed the architecture, built the
-              30+ table database, developed 30+ REST API endpoints, and shipped
-              the Powerfull NodeJS Web-App with live tournament management, team
-              organization, and community
-            </div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <div
-            class="tl-dot"
-            style="
-              background: var(--P);
-              box-shadow: 0 0 12px var(--Pg);
+              background: var(--A);
+              box-shadow: 0 0 12px var(--Ag);
               animation: pulse 2s infinite;
             "
           ></div>
           <div class="tl-yr">Now →</div>
           <div>
-            <div class="tl-t">AI Systems &amp; Scale</div>
+            <div class="tl-t">Compilers, Parallel Systems &amp; Applied AI</div>
             <div class="tl-d">
-              Exploring AI / ML, agentic systems, and scalable architecture.
-              Building toward products that solve real problems — and learning
-              everything it takes to get there.
+              Built OptiScript (ML-assisted API compiler) and an OpenMP parallel
+              heat diffusion simulator while continuing to scale real-world
+              products.
             </div>
           </div>
         </div>
@@ -2158,27 +2127,25 @@
 
     <div class="divider"></div>
 
-    <!-- LAB & MINI-PROJECTS -->
+    <!-- LAB & COURSEWORK -->
     <section class="sec" id="lab-projects">
-      <div class="slabel">Lab & Coursework</div>
+      <div class="slabel">Lab &amp; Coursework</div>
       <h2 class="stitle fu" data-fu="blur">
-        Recent <span class="gt">Mini-Projects</span>
+        Academic &amp; <span class="gt">Foundation Work</span>
       </h2>
       <div class="proj-grid">
         <div class="glass pcard fu" data-fu="scale">
-          <div class="pbadge b-f"><span class="bd"></span>Backend Focus</div>
-          <h3 class="ptitle">Library Management REST API</h3>
+          <div class="pbadge b-f"><span class="bd"></span>Systems · C++</div>
+          <h3 class="ptitle">Parallel Heat Diffusion Simulator</h3>
           <p class="pdesc">
-            A robust backend service engineered for managing library inventory,
-            user interactions, and book tracking. Built with complete RESTful
-            principles, handling complex database relationships and optimized
-            server initialization.
+            Implemented serial and OpenMP-parallel 2D heat-diffusion simulations
+            with temperature heatmap output; extending toward live visualization
+            and side-by-side performance comparison.
           </p>
           <div class="stack">
-            <span class="si">Node.js</span>
-            <span class="si">Express.js</span>
-            <span class="si">MySQL</span>
-            <span class="si">REST Architecture</span>
+            <span class="si">C++</span>
+            <span class="si">OpenMP</span>
+            <span class="si">Parallel Computing</span>
           </div>
         </div>
 
@@ -2187,19 +2154,25 @@
           data-fu="scale"
           style="transition-delay: 0.1s"
         >
-          <div class="pbadge b-a"><span class="bd"></span>Frontend Focus</div>
-          <h3 class="ptitle">React Task Ecosystem</h3>
+          <div class="pbadge b-a"><span class="bd"></span>Internship Project</div>
+          <h3 class="ptitle">EV Battery Swapping Technology WebPage</h3>
           <p class="pdesc">
-            A comprehensive productivity application featuring task deadlines,
-            customizable reminders, and intuitive drag-and-drop sorting
-            capabilities. Includes a fully integrated dark mode toggle for
-            enhanced accessibility.
+            Responsive informational website explaining EV battery-swapping
+            technology vs. conventional charging, featuring animations, an
+            interactive quiz, and persistent light/dark theme support.
           </p>
           <div class="stack">
-            <span class="si">ReactJS</span>
-            <span class="si">State Management</span>
-            <span class="si">Drag & Drop UI</span>
+            <span class="si">HTML5</span>
+            <span class="si">CSS3</span>
             <span class="si">JavaScript</span>
+          </div>
+          <div class="plinks">
+            <a
+              href="https://github.com/Aryan-Mohite/Internship-Final-Project"
+              target="_blank"
+              class="pl pl-g"
+              >⬡ GitHub</a
+            >
           </div>
         </div>
       </div>
@@ -2219,155 +2192,142 @@
       >
         <div class="exp-hd">
           <div>
-            <div class="exp-role">Web Development Intern .</div>
-            <div class="exp-co">Iinnfokidaa Solutions Pvt. Ltd. · Online</div>
+            <div class="exp-role">Co-Founder &amp; Lead Engineer</div>
+            <div class="exp-co">ArenaX · Live Product</div>
           </div>
-          <div class="exp-dur">June 2025 — July 2025</div>
+          <div class="exp-dur">2026 — Present</div>
         </div>
         <div
           style="height: 1px; background: var(--b); margin-bottom: 1.2rem"
         ></div>
         <ul class="exp-list">
           <li>
-            Developed and maintained responsive web applications using HTML,
-            CSS, and modern JavaScript
+            Co-building ArenaX, a live esports platform uniting tournament
+            discovery, teammate finding, player profiles, communities, and
+            streaming.
           </li>
           <li>
-            Collaborated with design teams to translate UI/UX wireframes into
-            functional, pixel-perfect interfaces
+            Helped take the product from concept to a publicly launched web
+            platform across frontend, backend integration, product decisions,
+            and deployment.
           </li>
           <li>
-            Contributed to backend API development and frontend integration,
-            improving data flow and user experience
+            Designed and implemented core flows including user authentication,
+            protected routes, tournament discovery, team-finding, and community
+            features.
           </li>
           <li>
-            Participated in agile development cycles — sprints, code reviews,
-            and daily standups
-          </li>
-          <li>
-            Optimized existing codebase for performance, accessibility, and
-            cross-browser compatibility
+            Built with React, Vite, Node.js, Express.js, MySQL, Socket.IO, JWT
+            authentication, security middleware, and rate limiting.
           </li>
         </ul>
-        <div class="stack" style="margin-top: 1.2rem">
-          <span class="si">HTML</span><span class="si">CSS</span
-          ><span class="si">JavaScript</span><span class="si">React</span
-          ><span class="si">Python</span><span class="si">DB</span>
+        <div class="stack" style="margin-top: 1.2rem; margin-bottom: 2.2rem">
+          <span class="si">React</span><span class="si">Vite</span
+          ><span class="si">Node.js</span><span class="si">Express.js</span
+          ><span class="si">MySQL</span><span class="si">Socket.IO</span
+          ><span class="si">JWT</span>
         </div>
-      
-      
+
         <div class="exp-hd">
           <div>
-            <div class="exp-role">Web Development Intern .</div>
-            <div class="exp-co">D Sign Design · Hybrid</div>
+            <div class="exp-role">Agentic AI Intern</div>
+            <div class="exp-co">Capabl India · Online</div>
           </div>
-          <div class="exp-dur">April 2026 — July 2026</div>
+          <div class="exp-dur">2026</div>
         </div>
         <div
           style="height: 1px; background: var(--b); margin-bottom: 1.2rem"
         ></div>
         <ul class="exp-list">
           <li>
-            Developed responsive frontend pages using React.js, creating a clean and user-friendly interface.
+            Completed an Agentic AI internship focused on building StudyOS, an
+            AI-assisted study platform for engineering students.
           </li>
           <li>
-            Collaborated with teams to Implement reusable UI components and integrated them with backend APIs for seamless functionality.
+            Worked on PDF/syllabus processing and LLM-powered workflows to
+            generate structured study resources and support exam study planning.
           </li>
           <li>
-            Assisted in designing the project structure and improving the overall user experience.
-          </li>
-          <li>
-            Collaborated with the team using Git and GitHub for version control, feature development, and code management.
-          </li>
-          <li>
-            Participated in testing, debugging, and optimizing the application to ensure smooth performance and reliability.
+            Integrated AI capabilities into the full-stack application,
+            debugging workflows, testing features, and improving project
+            structure.
           </li>
         </ul>
-        <div class="stack" style="margin-top: 1.2rem">
-          <span class="si">HTML</span><span class="si">CSS</span
-          ><span class="si">Django</span><span class="si">React</span
-          ><span class="si">Python</span><span class="si">DB</span>
+        <div class="stack" style="margin-top: 1.2rem; margin-bottom: 2.2rem">
+          <span class="si">Next.js</span><span class="si">FastAPI</span
+          ><span class="si">LangChain</span><span class="si">LangGraph</span
+          ><span class="si">Qdrant</span><span class="si">MySQL</span>
         </div>
-     
-      <div class="exp-hd">
+
+        <div class="exp-hd">
           <div>
-            <div class="exp-role">Agentic AI Intern .</div>
-            <div class="exp-co">Capabl. India · Online</div>
+            <div class="exp-role">Full-Stack Web Development Intern</div>
+            <div class="exp-co">IINNFOKIDAA Solutions Pvt. Ltd. · Online</div>
           </div>
-          <div class="exp-dur">June 2026 — Aug 2026</div>
+          <div class="exp-dur">Jun 2025 — Jul 2025</div>
         </div>
         <div
           style="height: 1px; background: var(--b); margin-bottom: 1.2rem"
         ></div>
         <ul class="exp-list">
           <li>
-            Developed an AI-powered student learning platform to simplify studying through intelligent automation.
+            Built a responsive informational website for EV battery-swapping
+            technology as the internship project.
           </li>
           <li>
-            Implemented secure user authentication, dashboard functionality, and syllabus PDF upload features.
-          </li>
-          <li>
-            Integrated Large Language Models (LLMs) to extract content from PDFs and generate structured study notes.
-          </li>
-          <li>
-            Designed and connected the frontend, backend,AI Agents and database to provide a seamless user experience.
-          </li>
-          <li>
-            Improved the project's architecture, optimized the codebase, and collaborated using Git and GitHub for efficient development.
+            Applied frontend web-development skills to structure and implement a
+            clean, responsive user interface.
           </li>
         </ul>
         <div class="stack" style="margin-top: 1.2rem">
-          <span class="si">React</span><span class="si">NextJS</span
-          ><span class="si">Python</span><span class="si">LLM APIs</span
-          ><span class="si">AI Agents</span><span class="si">Vector DB</span>
+          <span class="si">HTML5</span><span class="si">CSS3</span
+          ><span class="si">JavaScript</span>
         </div>
-      
+      </div>
     </section>
-    
+
     <div class="divider"></div>
 
     <!-- CERTIFICATIONS -->
     <section class="sec" id="certifications">
       <div class="slabel">Certifications</div>
       <h2 class="stitle fu" data-fu="blur">
-        Verified <span class="gt">Skills</span>
+        Verified <span class="gt">Credentials</span>
       </h2>
       <div class="certs-grid" style="margin-top: 2rem">
         <div class="glass cert-card fu">
-          <div
-            class="cert-icon"
-            style="background: color-mix(in srgb, var(--A) 10%, transparent)"
-          >
-            🐍
-          </div>
-          <div class="cert-name">Agentic AI Saksham</div>
-          <div class="cert-iss">Capabl.</div>
-          <div class="cert-date">2026</div>
-        </div>
-        <div class="glass cert-card fu" style="transition-delay: 0.2s">
           <div
             class="cert-icon"
             style="background: color-mix(in srgb, var(--G) 10%, transparent)"
           >
             🤖
           </div>
-          <div class="cert-name"> Al Fluency Framework & Foundations</div>
+          <div class="cert-name">AI Fluency Framework &amp; Foundations</div>
           <div class="cert-iss">Anthropic</div>
-          <div class="cert-date">2026</div>
+          <div class="cert-date">Jun 2026</div>
         </div>
         <div class="glass cert-card fu" style="transition-delay: 0.1s">
+          <div
+            class="cert-icon"
+            style="background: color-mix(in srgb, var(--A) 10%, transparent)"
+          >
+            ⚡
+          </div>
+          <div class="cert-name">Agentic AI Saksham Program</div>
+          <div class="cert-iss">Capabl India</div>
+          <div class="cert-date">Apr 2026</div>
+        </div>
+        <div class="glass cert-card fu" style="transition-delay: 0.2s">
           <div
             class="cert-icon"
             style="background: color-mix(in srgb, var(--P) 12%, transparent)"
           >
             🌐
           </div>
-          <div class="cert-name">Web Development</div>
-          <div class="cert-iss">Mindluster</div>
-          <div class="cert-date">2024</div>
+          <div class="cert-name">Web Development Internship Certificate</div>
+          <div class="cert-iss">IINNFOKIDAA Solutions Pvt. Ltd.</div>
+          <div class="cert-date">Jun 2025</div>
         </div>
-        
-      
       </div>
     </section>
 
@@ -2375,9 +2335,9 @@
 
     <!-- TECH ARSENAL -->
     <section class="sec" id="arsenal">
-      <div class="slabel">Tech Arsenal</div>
+      <div class="slabel">Technical Skills</div>
       <h2 class="stitle fu" data-fu="blur">
-        My <span class="gt">Weapon Rack</span>
+        Core <span class="gt">Stack</span>
       </h2>
       <div class="ars-grid" style="margin-top: 2rem">
         <div class="glass ars-card fu">
@@ -2386,173 +2346,64 @@
               class="ars-icon"
               style="background: color-mix(in srgb, var(--A) 10%, transparent)"
             >
-              ⚔️
+              ◈
             </div>
-            <div class="ars-title">Frontend</div>
+            <div class="ars-title">Languages</div>
           </div>
           <div class="ars-items">
-            <span class="atag">React</span><span class="atag">JavaScript</span
-            ><span class="atag">HTML5</span><span class="atag">CSS3</span
-            ><span class="atag">TailwindCSS</span
-            >
+            <span class="atag">Python</span><span class="atag">JavaScript</span
+            ><span class="atag">TypeScript</span><span class="atag">C++</span
+            ><span class="atag">SQL</span>
           </div>
         </div>
         <div class="glass ars-card fu" style="transition-delay: 0.08s">
           <div class="ars-hd">
             <div
               class="ars-icon"
-              style="background: color-mix(in srgb, var(--G) 10%, transparent)"
+              style="background: color-mix(in srgb, var(--P) 12%, transparent)"
             >
-              🛡️
+              ⚡
             </div>
-            <div class="ars-title">Backend</div>
+            <div class="ars-title">Web &amp; Backend</div>
           </div>
           <div class="ars-items">
-            <span class="atag">Node JS</span><span class="atag">Python</span
-            ><span class="atag">REST APIs</span
-            ><span class="atag">FastAPI</span>
+            <span class="atag">React</span><span class="atag">Next.js</span
+            ><span class="atag">Node.js</span><span class="atag">Express.js</span
+            ><span class="atag">FastAPI</span><span class="atag">Tailwind CSS</span>
           </div>
         </div>
         <div class="glass ars-card fu" style="transition-delay: 0.16s">
           <div class="ars-hd">
             <div
               class="ars-icon"
-              style="background: color-mix(in srgb, var(--P) 12%, transparent)"
+              style="background: color-mix(in srgb, var(--O) 12%, transparent)"
             >
-              🗡️
+              ✦
             </div>
-            <div class="ars-title">Database</div>
+            <div class="ars-title">AI Engineering</div>
           </div>
           <div class="ars-items">
-            <span class="atag">MySQL</span><span class="atag">SQL</span
-            ><span class="atag">Schema Design</span
-            ><span class="atag">ER Modeling</span>
+            <span class="atag">LLM Integration</span
+            ><span class="atag">LangChain</span
+            ><span class="atag">LangGraph</span><span class="atag">RAG</span
+            ><span class="atag">Prompt &amp; Workflow Design</span>
           </div>
         </div>
         <div class="glass ars-card fu" style="transition-delay: 0.24s">
           <div class="ars-hd">
-            <div class="ars-icon" style="background: rgba(255, 184, 0, 0.1)">
-              🔮
+            <div
+              class="ars-icon"
+              style="background: color-mix(in srgb, var(--G) 10%, transparent)"
+            >
+              ⬡
             </div>
-            <div class="ars-title">AI / ML</div>
+            <div class="ars-title">Data &amp; Infrastructure</div>
           </div>
           <div class="ars-items">
-            <span class="atag">NumPy</span><span class="atag">Pandas</span
-            ><span class="atag">Scikit-Learn</span
-            ><span class="atag">Matplotlib</span>
-          </div>
-        </div>
-        <div
-          class="glass ars-card fu"
-          style="grid-column: span 2; transition-delay: 0.32s"
-        >
-          <div class="ars-hd">
-            <div class="ars-icon" style="background: rgba(255, 110, 110, 0.1)">
-              🛠️
-            </div>
-            <div class="ars-title">Tools &amp; Workflow</div>
-          </div>
-          <div class="ars-items">
-            <span class="atag">GitHub</span><span class="atag">GitHub Actions</span
-            ><span class="atag">VS Code</span><span class="atag">Linux</span
-            ><span class="atag">Canva</span><span class="atag">Google Analytics</span
-            ><span class="atag">Vite</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- ROADMAP -->
-    <section class="sec" id="roadmap">
-      <div class="slabel">Learning Roadmap</div>
-      <h2 class="stitle fu" data-fu="blur">
-        What I'm <span class="gt">Building Toward</span>
-      </h2>
-      <div class="rm-grid" style="margin-top: 2rem">
-        <div class="glass rm-card fu">
-          <div class="rm-hd">
-            <div
-              style="
-                width: 8px;
-                height: 8px;
-                border-radius: 50%;
-                background: var(--G);
-                box-shadow: 0 0 8px var(--Gg);
-                animation: pulse 2s infinite;
-              "
-            ></div>
-            Currently Learning
-          </div>
-          <div class="rmi">
-            <div class="rmd c"></div>
-            <span class="rmt">React — Advanced Patterns</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd c"></div>
-            <span class="rmt">Data Structures &amp; Algorithms</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd c"></div>
-            <span class="rmt">AI / ML Fundamentals</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd c"></div>
-            <span class="rmt">System Design Basics</span>
-          </div>
-          <div class="rm-prog">
-            <div class="rm-prog-lbl">Overall Progress</div>
-            <div class="rm-prog-bar">
-              <div
-                class="rm-prog-fill"
-                style="
-                  --w: 65%;
-                  background: linear-gradient(90deg, var(--G), var(--A));
-                "
-              ></div>
-            </div>
-          </div>
-        </div>
-        <div class="glass rm-card fu" style="transition-delay: 0.15s">
-          <div class="rm-hd">
-            <div
-              style="
-                width: 8px;
-                height: 8px;
-                border-radius: 50%;
-                background: var(--P);
-              "
-            ></div>
-            Next Up
-          </div>
-          <div class="rmi">
-            <div class="rmd f"></div>
-            <span class="rmt">Agentic AI Systems</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd f"></div>
-            <span class="rmt">Cloud — AWS / GCP</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd f"></div>
-            <span class="rmt">MLOps &amp; Model Deployment</span>
-          </div>
-          <div class="rmi">
-            <div class="rmd f"></div>
-            <span class="rmt">Microservices Architecture</span>
-          </div>
-          <div class="rm-prog">
-            <div class="rm-prog-lbl">Planned Completion</div>
-            <div class="rm-prog-bar">
-              <div
-                class="rm-prog-fill"
-                style="
-                  --w: 10%;
-                  background: linear-gradient(90deg, var(--P), var(--A));
-                "
-              ></div>
-            </div>
+            <span class="atag">MySQL</span><span class="atag">Qdrant</span
+            ><span class="atag">REST APIs</span><span class="atag">JWT</span
+            ><span class="atag">Socket.IO</span><span class="atag">OpenMP</span
+            ><span class="atag">Git / GitHub</span>
           </div>
         </div>
       </div>
@@ -2661,7 +2512,7 @@
           </div>
           <div class="tline">
             <span class="to">role </span
-            ><span class="thl">Engineer · Developer · Builder</span>
+            ><span class="thl">Full-Stack · Applied AI · Systems</span>
           </div>
           <div class="tline">
             <span class="to">status </span
@@ -2669,16 +2520,16 @@
           </div>
           <div class="tline">
             <span class="to">education </span
-            ><span class="thl">SY CSE — Engineering College</span>
+            ><span class="thl">TY B.Tech CSE — WCE Sangli (2024–2028)</span>
           </div>
           <div class="tline">
             <span class="to">stack </span
-            ><span class="thl">React · Python · Flask · MySQL · AI/ML</span>
+            ><span class="thl">Next.js · React · Node.js · FastAPI · LangGraph · MySQL · C++</span>
           </div>
           <div class="tline">
             <span class="to">github </span
             ><span class="thl" style="color: var(--A)"
-              >github.com/aryanmohite</span
+              >github.com/Aryan-Mohite</span
             >
           </div>
           <div class="tline">
@@ -2809,8 +2660,8 @@
           this.r = Math.random() * 1.3 + 0.3;
           this.vx = (Math.random() - 0.5) * 0.15;
           this.vy = -(Math.random() * 0.25 + 0.05);
-          this.a = Math.random() * 0.38 + 0.07;
-          this.c = Math.random() > 0.5 ? "220,38,38" : "153,27,27"; // Red shades for particles
+          this.a = Math.random() * 0.28 + 0.05;
+          this.c = Math.random() > 0.5 ? "56,189,248" : "129,140,248"; // Subtle cool slate-cyan & indigo particles
           return this;
         },
         tick() {
@@ -2858,9 +2709,9 @@
               const a = w * 0.06;
               ctx.beginPath();
               ctx.arc(x, y, 1.1, 0, Math.PI * 2);
-              ctx.fillStyle = `rgba(220,38,38,${a * 1.6})`;
+              ctx.fillStyle = `rgba(56,189,248,${a * 1.4})`;
               ctx.fill();
-              ctx.strokeStyle = `rgba(220,38,38,${a * 0.5})`;
+              ctx.strokeStyle = `rgba(129,140,248,${a * 0.45})`;
               ctx.lineWidth = 0.3;
               if (x + step < W + step) {
                 ctx.beginPath();
@@ -2962,31 +2813,31 @@
           CY = 270;
         const skills = [
           { n: "React", cat: "fe", orb: 1, base: 0 },
-          { n: "JS", cat: "fe", orb: 1, base: Math.PI },
-          { n: "HTML", cat: "fe", orb: 2, base: 0 },
-          { n: "CSS", cat: "fe", orb: 2, base: Math.PI * 0.5 },
-          { n: "Flask", cat: "be", orb: 2, base: Math.PI * 1.15 },
-          { n: "Python", cat: "be", orb: 2, base: Math.PI * 1.7 },
-          { n: "MySQL", cat: "db", orb: 3, base: 0.3 },
-          { n: "NumPy", cat: "ai", orb: 3, base: Math.PI * 0.42 },
-          { n: "Pandas", cat: "ai", orb: 3, base: Math.PI * 0.88 },
-          { n: "Scikit", cat: "ai", orb: 3, base: Math.PI * 1.35 },
-          { n: "Tailwind", cat: "fe", orb: 3, base: Math.PI * 1.78 },
-          { n: "Git", cat: "tl", orb: 4, base: 0 },
-          { n: "GitHub", cat: "tl", orb: 4, base: Math.PI * 0.33 },
-          { n: "VS Code", cat: "tl", orb: 4, base: Math.PI * 0.68 },
-          { n: "TypeScript", cat: "fe", orb: 4, base: Math.PI },
-          { n: "REST API", cat: "be", orb: 4, base: Math.PI * 1.45 },
-          { n: "Figma", cat: "tl", orb: 4, base: Math.PI * 1.78 },
+          { n: "Next.js", cat: "fe", orb: 1, base: Math.PI },
+          { n: "TypeScript", cat: "fe", orb: 2, base: 0 },
+          { n: "Node.js", cat: "be", orb: 2, base: Math.PI * 0.5 },
+          { n: "FastAPI", cat: "be", orb: 2, base: Math.PI * 1.05 },
+          { n: "Python", cat: "be", orb: 2, base: Math.PI * 1.55 },
+          { n: "MySQL", cat: "db", orb: 3, base: 0.25 },
+          { n: "Qdrant", cat: "db", orb: 3, base: Math.PI * 0.42 },
+          { n: "LangGraph", cat: "ai", orb: 3, base: Math.PI * 0.85 },
+          { n: "LangChain", cat: "ai", orb: 3, base: Math.PI * 1.3 },
+          { n: "RAG", cat: "ai", orb: 3, base: Math.PI * 1.75 },
+          { n: "Express.js", cat: "be", orb: 4, base: 0 },
+          { n: "C++", cat: "tl", orb: 4, base: Math.PI * 0.33 },
+          { n: "OpenMP", cat: "tl", orb: 4, base: Math.PI * 0.66 },
+          { n: "Socket.IO", cat: "be", orb: 4, base: Math.PI },
+          { n: "Tailwind", cat: "fe", orb: 4, base: Math.PI * 1.35 },
+          { n: "Git / GitHub", cat: "tl", orb: 4, base: Math.PI * 1.7 },
         ];
 
-        // Colors corresponding to CSS variables updated to match the red theme
+        // Cool subtle palette matching CSS variables
         const colors = {
-          fe: "#dc2626", // --A
-          be: "#050505", // --bg
-          db: "#f87171", // --O
-          ai: "#991b1b", // --P
-          tl: "#ef4444", // --G
+          fe: "#38bdf8", // --A (sky cyan)
+          be: "#818cf8", // --P (periwinkle indigo)
+          db: "#2dd4bf", // --O (cool teal)
+          ai: "#a78bfa", // soft violet
+          tl: "#34d399", // --G (mint emerald)
         };
 
         const spds = [0, 0.32, 0.2, 0.13, 0.09];
@@ -2994,9 +2845,9 @@
         let hov = -1,
           t = 0;
         const rootStyle = getComputedStyle(document.documentElement);
-        const accentHex = rootStyle.getPropertyValue("--A").trim() || "#dc2626";
-        const secHex = rootStyle.getPropertyValue("--P").trim() || "#991b1b";
-        const textHex = rootStyle.getPropertyValue("--T").trim() || "#f8fafc";
+        const accentHex = rootStyle.getPropertyValue("--A").trim() || "#38bdf8";
+        const secHex = rootStyle.getPropertyValue("--P").trim() || "#818cf8";
+        const textHex = rootStyle.getPropertyValue("--T").trim() || "#e2e8f0";
         const ringRgb = hexRgb2(textHex);
         const accentRgb = hexRgb2(accentHex);
         const secRgb = hexRgb2(secHex);
@@ -3243,7 +3094,7 @@
         const accent =
           getComputedStyle(document.documentElement)
             .getPropertyValue("--A")
-            .trim() || "#dc2626";
+            .trim() || "#38bdf8";
         function frame() {
           ctx.fillStyle = "rgba(0,0,0,.08)";
           ctx.fillRect(0, 0, innerWidth, innerHeight);
